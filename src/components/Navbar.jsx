@@ -76,7 +76,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
 
       {/* Mobile Menu */}
       <div
-        className={`xl:hidden bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 px-6 overflow-hidden transition-all duration-300 ${
+        className={`xl:hidden  bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 px-6 overflow-hidden transition-all duration-300 ${
           menuOpen
             ? "max-h-96 py-4 flex flex-col gap-1 shadow-xl"
             : "max-h-0 py-0"
@@ -91,7 +91,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
               duration={600}
               offset={-64}
               onClick={() => setMenuOpen(false)}
-              className="py-3 px-2 text-gray-700 dark:text-gray-300 hover:text-teal-500 font-medium border-b last:border-0"
+              className="py-3 px-2 text-gray-700 dark:text-gray-300 hover:text-teal-500 font-medium border-b last:border-0 section-container"
             >
               {link.name}
             </Link>
