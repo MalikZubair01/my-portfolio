@@ -91,76 +91,88 @@ export default function Projects() {
         </motion.div>
 
         {/* CARDS */}
-        <div
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"
-          style={{
-            padding: "12px",
-          }}
-        >
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 ">
           {projects.map((project, i) => (
             <motion.div
               key={i}
-              initial={{ opacity: 0, y: 50, scale: 0.96 }}
+              initial={{ opacity: 0, y: 60, scale: 0.95 }}
               animate={
                 inView
                   ? { opacity: 1, y: 0, scale: 1 }
-                  : { opacity: 0, y: 50, scale: 0.96 }
+                  : { opacity: 0, y: 60, scale: 0.95 }
               }
               transition={{
-                delay: i * 0.08,
-                duration: 0.6,
-                ease: "easeOut",
+                delay: i * 0.12,
+                duration: 0.7,
+                ease: [0.34, 1.2, 0.64, 1],
               }}
-              whileHover={{ y: -10 }}
-              className="group relative flex flex-col min-h-[200px] bg-gray-50 dark:bg-gray-800 rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-xl hover:border-teal-500/40 transition-all duration-300"
+              className="flex flex-col min-h-[230px] bg-gray-50 dark:bg-gray-800 rounded-2xl border border-gray-100 dark:border-gray-700 shadow-md hover:shadow-xl transition-all duration-300"
             >
-              {/* top line */}
-              <div className="h-0.5 w-full bg-gradient-to-r from-teal-400 via-teal-300 to-teal-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              {/* TOP GRADIENT LINE */}
+              {/* <motion.div
+                initial={{ scaleX: 0 }}
+                animate={inView ? { scaleX: 1 } : {}}
+                transition={{ duration: 0.6, delay: i * 0.1 }}
+                className="h-0.5 origin-left bg-gradient-to-r from-teal-400 via-teal-300 to-teal-500"
+              /> */}
 
-              <div className="relative flex flex-col flex-1 p-6">
-                {/* TITLE SECTION */}
-                <div className="flex justify-between items-start gap-3 transition-all duration-300 md:group-hover:opacity-0 md:group-hover:-translate-y-2 p-4">
-                  <h3
-                    className="text-lg text-center font-bold text-gray-900 dark:text-white leading-snug flex-1"
-                    style={{
-                      padding: "12px",
-                    }}
-                  >
+              <div
+                className="flex flex-col flex-1 p-6 gap-5"
+                style={{
+                  padding: "12px",
+                }}
+              >
+                {/* TITLE + UNDERLINE */}
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={inView ? { opacity: 1, y: 0 } : {}}
+                  transition={{ duration: 0.5, delay: i * 0.15 }}
+                  className="flex flex-col items-center gap-2"
+                >
+                  <h3 className="text-lg font-bold text-center text-gray-900 dark:text-white leading-snug">
                     {project.title}
                   </h3>
-                </div>
 
-                {/* HOVER / MOBILE OVERLAY */}
-                <div
-                  className="
-            absolute inset-0 flex flex-col items-center justify-center px-5 gap-3
-            bg-gray-50/95 dark:bg-gray-800/95 backdrop-blur-sm
+                  {/* animated underline */}
+                  <motion.span
+                    initial={{ width: 0 }}
+                    animate={inView ? { width: "60%" } : {}}
+                    transition={{ duration: 0.6, delay: i * 0.2 }}
+                    className="h-0.5 bg-gradient-to-r from-teal-400 via-teal-300 to-teal-500 rounded-full"
+                  />
+                </motion.div>
 
-            translate-y-0 md:translate-y-full
-            md:group-hover:translate-y-0
-
-            transition-all duration-500
-          "
-                  style={{
-                    transitionTimingFunction:
-                      "cubic-bezier(0.34, 1.2, 0.64, 1)",
+                {/* DESCRIPTION */}
+                <motion.p
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={inView ? { opacity: 1, y: 0 } : {}}
+                  transition={{
+                    duration: 0.6,
+                    delay: i * 0.25,
+                    ease: "easeOut",
                   }}
+                  className="text-sm text-center text-gray-500 dark:text-gray-400 leading-relaxed"
                 >
-                  <p className="text-gray-500 dark:text-gray-400 text-sm text-center leading-relaxed">
-                    {project.description}
-                  </p>
+                  {project.description}
+                </motion.p>
 
-                  {project.link && (
-                    <a
-                      href={project.link}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex items-center gap-1 text-teal-500 text-xs font-semibold hover:underline"
-                    >
-                      Visit site <FaExternalLinkAlt size={9} />
-                    </a>
-                  )}
-                </div>
+                {/* LINK */}
+                {project.link && (
+                  <motion.a
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={inView ? { opacity: 1, y: 0 } : {}}
+                    transition={{
+                      duration: 0.6,
+                      delay: i * 0.3,
+                    }}
+                    href={project.link}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-auto flex justify-center items-center gap-1 text-teal-500 text-xs font-semibold"
+                  >
+                    Visit site <FaExternalLinkAlt size={9} />
+                  </motion.a>
+                )}
               </div>
             </motion.div>
           ))}
