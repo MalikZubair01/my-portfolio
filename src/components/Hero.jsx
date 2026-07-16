@@ -104,16 +104,18 @@ export default function Hero() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.8 }}
           >
-            A passionate Frontend Developer with a strong specialisation in
-            React.js and Next.js, and growing expertise in backend development
-            as part of the MERN stack. I have a proven track record of
-            delivering clean, responsive, and high-performance web applications
-            across healthcare, e-commerce, and corporate domains. Experienced in
-            building dynamic multi-dashboard platforms with a focus on
-            component-based architecture, intuitive UI design, and seamless API
-            integration. Expanding my skill set into Node.js, Express.js, and
-            MongoDB, I am committed to growing into a well-rounded full-stack
-            developer while maintaining excellence on the frontend.
+            A passionate Full Stack MERN Developer with strong expertise in
+            React.js, Next.js, Node.js, Express.js, and MongoDB, specializing in
+            building scalable, responsive, and high-performance web
+            applications. I have a proven track record of delivering modern
+            solutions across healthcare, e-commerce, and corporate domains, with
+            a strong focus on frontend development while architecting robust
+            backend systems and RESTful APIs. Experienced in developing dynamic
+            dashboards, component-based applications, authentication systems,
+            database-driven features, and seamless API integrations. Committed
+            to writing clean, maintainable code and continuously improving my
+            skills to build end-to-end applications that deliver exceptional
+            user experiences and business value.
           </motion.p>
         </motion.div>
       </div>

@@ -73,7 +73,7 @@ const skillGroups = [
     ],
   },
   {
-    title: "Backend & Database (Learning)",
+    title: "Backend & Database ",
     dotColor: "bg-purple-500",
     glowColor: "rgba(168,85,247,0.15)",
     skills: [
@@ -92,11 +92,11 @@ const skillGroups = [
         icon: <SiMongodb className="text-green-400" size={34} />,
         desc: "NoSQL document database for flexible, schema-less data storage.",
       },
-      {
-        name: "Stripe",
-        icon: <SiStripe className="text-indigo-400" size={34} />,
-        desc: "Payment processing API for integrating secure transactions.",
-      },
+      // {
+      //   name: "Stripe",
+      //   icon: <SiStripe className="text-indigo-400" size={34} />,
+      //   desc: "Payment processing API for integrating secure transactions.",
+      // },
     ],
   },
   {
