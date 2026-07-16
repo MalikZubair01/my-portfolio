@@ -153,7 +153,8 @@ export default function Contact() {
     },
   ];
 
-  // Input field shared classes
+  // Input field shared classes// 
+  console.log("here show")
   const baseInput =
     "w-full bg-transparent border-b py-3 text-sm outline-none placeholder-gray-400 transition";
   const normalBorder =
