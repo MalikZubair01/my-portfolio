@@ -146,7 +146,7 @@ export default function Contact() {
       key: "gh",
       icon: <FaGithub size={21} />,
       label: "GitHub",
-      href: "https://github.com/YOUR_GITHUB_USERNAME",
+      href: "https://github.com/MalikZubair01",
       hoverColor: "hover:text-gray-900 dark:hover:text-white",
       hoverBorder: "hover:border-gray-400",
       hoverBg: "hover:bg-gray-100 dark:hover:bg-gray-700",
